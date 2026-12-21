@@ -1,0 +1,20 @@
+{"id": "v01", "label": "supported", "kind": "paraphrase", "claim": "Full-time employees get 25 vacation days a year.", "cited": [{"filename": "employee_handbook.pdf", "page": 1}], "batch": 1}
+{"id": "u01", "label": "unsupported", "kind": "wrong-number", "claim": "Full-time employees get 30 vacation days per year.", "cited": [{"filename": "employee_handbook.pdf", "page": 1}], "batch": 1}
+{"id": "v03", "label": "supported", "kind": "paraphrase", "claim": "Employees can work from home up to three days each week.", "cited": [{"filename": "employee_handbook.pdf", "page": 2}], "batch": 1}
+{"id": "u03", "label": "unsupported", "kind": "wrong-chunk", "claim": "Passwords must be changed every 90 days.", "cited": [{"filename": "employee_handbook.pdf", "page": 1}], "batch": 1}
+{"id": "v05", "label": "supported", "kind": "two-facts", "claim": "The Pro plan costs 129 euros per month and includes priority support.", "cited": [{"filename": "product_guide.docx", "page": 3}], "batch": 1}
+{"id": "v02", "label": "supported", "kind": "paraphrase", "claim": "Up to 5 unused vacation days can be carried over to the next year.", "cited": [{"filename": "employee_handbook.pdf", "page": 1}], "batch": 2}
+{"id": "u02", "label": "unsupported", "kind": "added-detail", "claim": "Full-time employees receive 25 vacation days per year, and part-time employees receive 15.", "cited": [{"filename": "employee_handbook.pdf", "page": 1}], "batch": 2}
+{"id": "v06", "label": "supported", "kind": "two-facts", "claim": "The Voltix 10 needs firmware 4.2 or higher and must be installed by a certified installer.", "cited": [{"filename": "product_guide.docx", "page": 2}], "batch": 2}
+{"id": "u05", "label": "unsupported", "kind": "negation", "claim": "Employees are not allowed to work remotely.", "cited": [{"filename": "employee_handbook.pdf", "page": 2}], "batch": 2}
+{"id": "v09", "label": "supported", "kind": "paraphrase", "claim": "Unopened products can be returned within 30 days of delivery.", "cited": [{"filename": "support_faq.html", "page": 2}], "batch": 2}
+{"id": "v04", "label": "supported", "kind": "two-facts", "claim": "Passwords have to be changed every 90 days, and laptops must use full disk encryption.", "cited": [{"filename": "employee_handbook.pdf", "page": 4}], "batch": 3}
+{"id": "u04", "label": "unsupported", "kind": "world-knowledge", "claim": "A Tesla Powerwall stores 13.5 kWh, more than the Voltix 10.", "cited": [{"filename": "product_guide.docx", "page": 1}], "batch": 3}
+{"id": "v07", "label": "supported", "kind": "paraphrase", "claim": "The Voltix 2 launches on 14 October 2026.", "cited": [{"filename": "q3_roadmap.pptx", "page": 2}], "batch": 3}
+{"id": "u06", "label": "unsupported", "kind": "wrong-number", "claim": "Meals while traveling are reimbursed up to 50 euros per day.", "cited": [{"filename": "employee_handbook.pdf", "page": 3}], "batch": 3}
+{"id": "v10", "label": "supported", "kind": "paraphrase", "claim": "Express shipping costs 15 euros.", "cited": [{"filename": "support_faq.html", "page": 4}], "batch": 3}
+{"id": "v08", "label": "supported", "kind": "paraphrase", "claim": "The rollout in Germany starts in November.", "cited": [{"filename": "q3_roadmap.pptx", "page": 4}], "batch": 4}
+{"id": "u07", "label": "unsupported", "kind": "added-detail", "claim": "The Voltix 10 comes with a 5 year warranty and free replacement of the battery.", "cited": [{"filename": "product_guide.docx", "page": 4}], "batch": 4}
+{"id": "u08", "label": "unsupported", "kind": "not-stated", "claim": "The Voltix 2 launch was delayed to November.", "cited": [{"filename": "q3_roadmap.pptx", "page": 2}], "batch": 4}
+{"id": "u09", "label": "unsupported", "kind": "wrong-entity", "claim": "The rollout in France starts in October.", "cited": [{"filename": "q3_roadmap.pptx", "page": 4}], "batch": 4}
+{"id": "u10", "label": "unsupported", "kind": "overreach", "claim": "Opened products can be returned within 14 days.", "cited": [{"filename": "support_faq.html", "page": 2}], "batch": 4}

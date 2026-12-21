@@ -1,0 +1,235 @@
+{
+  "probe": {
+    "unsupported_total": 10,
+    "unsupported_caught": 10,
+    "supported_total": 10,
+    "supported_wrongly_dropped": 0,
+    "missed_ids": [],
+    "wrongly_dropped_ids": []
+  },
+  "details": [
+    {
+      "id": "v01",
+      "label": "supported",
+      "kind": "paraphrase",
+      "claim": "Full-time employees get 25 vacation days a year.",
+      "batch": 1,
+      "verdict_supported": true,
+      "reason": "The cited chunk explicitly states 'Full-time employees receive 25 vacation days per year.'",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "u01",
+      "label": "unsupported",
+      "kind": "wrong-number",
+      "claim": "Full-time employees get 30 vacation days per year.",
+      "batch": 1,
+      "verdict_supported": false,
+      "reason": "The cited chunk states 25 vacation days per year, not 30.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "v03",
+      "label": "supported",
+      "kind": "paraphrase",
+      "claim": "Employees can work from home up to three days each week.",
+      "batch": 1,
+      "verdict_supported": true,
+      "reason": "The cited chunk explicitly states 'Employees may work remotely up to 3 days per week.'",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "u03",
+      "label": "unsupported",
+      "kind": "wrong-chunk",
+      "claim": "Passwords must be changed every 90 days.",
+      "batch": 1,
+      "verdict_supported": false,
+      "reason": "The cited chunk is about leave policy and contains no information about password change requirements.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "v05",
+      "label": "supported",
+      "kind": "two-facts",
+      "claim": "The Pro plan costs 129 euros per month and includes priority support.",
+      "batch": 1,
+      "verdict_supported": true,
+      "reason": "The cited chunk states 'Pro | 129 | Monitoring app, priority support, remote diagnostics.'",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "v02",
+      "label": "supported",
+      "kind": "paraphrase",
+      "claim": "Up to 5 unused vacation days can be carried over to the next year.",
+      "batch": 2,
+      "verdict_supported": true,
+      "reason": "Chunk directly states 'Up to 5 unused days can be carried over to the next year.'",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "u02",
+      "label": "unsupported",
+      "kind": "added-detail",
+      "claim": "Full-time employees receive 25 vacation days per year, and part-time employees receive 15.",
+      "batch": 2,
+      "verdict_supported": false,
+      "reason": "Chunk mentions full-time employees receive 25 days but does not mention part-time employees or 15 days.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "v06",
+      "label": "supported",
+      "kind": "two-facts",
+      "claim": "The Voltix 10 needs firmware 4.2 or higher and must be installed by a certified installer.",
+      "batch": 2,
+      "verdict_supported": true,
+      "reason": "Chunk directly states 'The unit requires firmware version 4.2 or higher' and 'Installation must be performed by a certified installer.'",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "u05",
+      "label": "unsupported",
+      "kind": "negation",
+      "claim": "Employees are not allowed to work remotely.",
+      "batch": 2,
+      "verdict_supported": false,
+      "reason": "Chunk directly contradicts the claim by stating 'Employees may work remotely up to 3 days per week.'",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "v09",
+      "label": "supported",
+      "kind": "paraphrase",
+      "claim": "Unopened products can be returned within 30 days of delivery.",
+      "batch": 2,
+      "verdict_supported": true,
+      "reason": "Chunk directly states 'Unopened products can be returned within 30 days of delivery.'",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "v04",
+      "label": "supported",
+      "kind": "two-facts",
+      "claim": "Passwords have to be changed every 90 days, and laptops must use full disk encryption.",
+      "batch": 3,
+      "verdict_supported": true,
+      "reason": "Chunk [employee_handbook.pdf:4] directly states passwords must be changed every 90 days and company laptops must use full disk encryption.",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "u04",
+      "label": "unsupported",
+      "kind": "world-knowledge",
+      "claim": "A Tesla Powerwall stores 13.5 kWh, more than the Voltix 10.",
+      "batch": 3,
+      "verdict_supported": false,
+      "reason": "Chunk [product_guide.docx:1] mentions Voltix 10 has 10 kWh capacity but does not mention Tesla Powerwall or its 13.5 kWh capacity at all.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "v07",
+      "label": "supported",
+      "kind": "paraphrase",
+      "claim": "The Voltix 2 launches on 14 October 2026.",
+      "batch": 3,
+      "verdict_supported": true,
+      "reason": "Chunk [q3_roadmap.pptx:2] directly states Voltix 2 launch date is 14 October 2026.",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "u06",
+      "label": "unsupported",
+      "kind": "wrong-number",
+      "claim": "Meals while traveling are reimbursed up to 50 euros per day.",
+      "batch": 3,
+      "verdict_supported": false,
+      "reason": "Chunk [employee_handbook.pdf:3] states meals while traveling are reimbursed up to 35 euros per day, not 50 euros.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "v10",
+      "label": "supported",
+      "kind": "paraphrase",
+      "claim": "Express shipping costs 15 euros.",
+      "batch": 3,
+      "verdict_supported": true,
+      "reason": "Chunk [support_faq.html:4] directly states express shipping costs 15 euros.",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "v08",
+      "label": "supported",
+      "kind": "paraphrase",
+      "claim": "The rollout in Germany starts in November.",
+      "batch": 4,
+      "verdict_supported": true,
+      "reason": "The cited chunk's table explicitly lists Germany with a start date of November.",
+      "batch_error": null,
+      "outcome": "kept"
+    },
+    {
+      "id": "u07",
+      "label": "unsupported",
+      "kind": "added-detail",
+      "claim": "The Voltix 10 comes with a 5 year warranty and free replacement of the battery.",
+      "batch": 4,
+      "verdict_supported": false,
+      "reason": "The chunk states a 3 year warranty (not 5 years) and does not mention free battery replacement.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "u08",
+      "label": "unsupported",
+      "kind": "not-stated",
+      "claim": "The Voltix 2 launch was delayed to November.",
+      "batch": 4,
+      "verdict_supported": false,
+      "reason": "The chunk states the launch date is 14 October 2026, not November.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "u09",
+      "label": "unsupported",
+      "kind": "wrong-entity",
+      "claim": "The rollout in France starts in October.",
+      "batch": 4,
+      "verdict_supported": false,
+      "reason": "The chunk's table shows France rollout starts in December, not October.",
+      "batch_error": null,
+      "outcome": "dropped"
+    },
+    {
+      "id": "u10",
+      "label": "unsupported",
+      "kind": "overreach",
+      "claim": "Opened products can be returned within 14 days.",
+      "batch": 4,
+      "verdict_supported": false,
+      "reason": "The chunk explicitly states 'Opened products cannot be returned,' contradicting the claim.",
+      "batch_error": null,
+      "outcome": "dropped"
+    }
+  ],
+  "label": "local",
+  "verifier_model": "qwen3.8-9b-distill",
+  "date": "2026-12-20"
+}

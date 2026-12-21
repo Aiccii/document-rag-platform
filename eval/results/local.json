@@ -1,0 +1,1163 @@
+{
+  "label": "local",
+  "date": "2026-12-20",
+  "provider": "ollama",
+  "embed_provider": "ollama",
+  "models": {
+    "planner": "qwen3.8-9b-distill",
+    "answer": "qwen3.8-9b-distill",
+    "verifier": "qwen3.8-9b-distill",
+    "embed": "bge-m3"
+  },
+  "min_similarity": 0.35,
+  "top_k": 6,
+  "chunk_tokens": 600,
+  "summary": {
+    "questions": 25,
+    "answerable": 20,
+    "unanswerable": 5,
+    "retrieval_hit_rate": 1.0,
+    "citation_accuracy": 1.0,
+    "answer_correctness": 1.0,
+    "false_refusal_rate": 0.0,
+    "correct_refusal_rate": 1.0,
+    "errors": 0,
+    "planner_fallbacks": 0,
+    "latency_p50_s": 33.95,
+    "latency_p95_s": 50.12,
+    "tokens_per_question": 1421
+  },
+  "results": [
+    {
+      "id": "q01",
+      "kind": "single-fact",
+      "question": "How many vacation days do full-time employees get?",
+      "answerable": true,
+      "answer": "Full-time employees receive 25 vacation days per year.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 31502.5,
+      "tokens": 1547,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q02",
+      "kind": "single-fact",
+      "question": "For how many days is sick leave paid in full?",
+      "answerable": true,
+      "answer": "Sick leave is paid in full for the first 30 days.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 24845.0,
+      "tokens": 1532,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q03",
+      "kind": "single-fact",
+      "question": "How many days per week can I work remotely?",
+      "answerable": true,
+      "answer": "Employees may work remotely up to 3 days per week.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "latency_ms": 23246.3,
+      "tokens": 1489,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q04",
+      "kind": "single-fact",
+      "question": "How much is the home office allowance?",
+      "answerable": true,
+      "answer": "The home office allowance is 300 euros (one-time payment).",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "latency_ms": 26804.1,
+      "tokens": 1587,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q05",
+      "kind": "single-fact",
+      "question": "What is the daily meal reimbursement limit when traveling?",
+      "answerable": true,
+      "answer": "The daily meal reimbursement limit when traveling is 35 euros per day.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        }
+      ],
+      "latency_ms": 25069.9,
+      "tokens": 1500,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q06",
+      "kind": "single-fact",
+      "question": "From what amount do travel costs need approval before booking?",
+      "answerable": true,
+      "answer": "Travel costs above 500 euros need approval from the department head before booking.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        }
+      ],
+      "latency_ms": 29778.9,
+      "tokens": 1555,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q07",
+      "kind": "single-fact",
+      "question": "How often must passwords be changed?",
+      "answerable": true,
+      "answer": "Passwords must be changed every 90 days.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        }
+      ],
+      "latency_ms": 34180.0,
+      "tokens": 1485,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q08",
+      "kind": "single-fact",
+      "question": "Within how long must a security incident be reported?",
+      "answerable": true,
+      "answer": "A security incident must be reported within 24 hours to the security desk.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        }
+      ],
+      "latency_ms": 36938.3,
+      "tokens": 1549,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q09",
+      "kind": "docx-section",
+      "question": "Which firmware version does the Voltix 10 require?",
+      "answerable": true,
+      "answer": "The Voltix 10 requires firmware version 4.2 or higher.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "product_guide.docx",
+          "page": 4
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 1
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        }
+      ],
+      "latency_ms": 33946.7,
+      "tokens": 1478,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q10",
+      "kind": "docx-table",
+      "question": "How much does the Pro plan cost per month?",
+      "answerable": true,
+      "answer": "The Pro plan costs 129 euros per month.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 37848.5,
+      "tokens": 1605,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q11",
+      "kind": "docx-section",
+      "question": "How long is the Voltix 10 warranty?",
+      "answerable": true,
+      "answer": "The Voltix 10 comes with a 3 year warranty.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "product_guide.docx",
+          "page": 4
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 1
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "product_guide.docx",
+          "page": 4
+        }
+      ],
+      "latency_ms": 37094.5,
+      "tokens": 1493,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q12",
+      "kind": "docx-section",
+      "question": "What is the usable capacity of the Voltix 10?",
+      "answerable": true,
+      "answer": "The Voltix 10 has a usable capacity of 10 kWh.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "product_guide.docx",
+          "page": 1
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "product_guide.docx",
+          "page": 1
+        }
+      ],
+      "latency_ms": 34166.9,
+      "tokens": 1355,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q13",
+      "kind": "pptx-slide",
+      "question": "When is the Voltix 2 launch?",
+      "answerable": true,
+      "answer": "The Voltix 2 launch date is 14 October 2026.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 4
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 1
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        }
+      ],
+      "latency_ms": 36511.4,
+      "tokens": 1347,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q14",
+      "kind": "pptx-slide",
+      "question": "How many engineers will be hired in Q3?",
+      "answerable": true,
+      "answer": "Six new engineers will be hired in Q3.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 1
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 30402.2,
+      "tokens": 1431,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q15",
+      "kind": "pptx-notes",
+      "question": "What budget was approved?",
+      "answerable": true,
+      "answer": "The approved budget is 2.4 million euros.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 1
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 31980.9,
+      "tokens": 1401,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q16",
+      "kind": "pptx-table",
+      "question": "When does the rollout start in Germany?",
+      "answerable": true,
+      "answer": "The rollout in Germany starts in November.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 4
+        }
+      ],
+      "latency_ms": 28456.3,
+      "tokens": 1380,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q17",
+      "kind": "html-section",
+      "question": "What are the support hours?",
+      "answerable": true,
+      "answer": "Support is available Monday to Friday from 08:00 to 18:00 CET.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 1
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        }
+      ],
+      "latency_ms": 39166.8,
+      "tokens": 1522,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q18",
+      "kind": "multi-part",
+      "question": "How long is the return period, and how much does express shipping cost?",
+      "answerable": true,
+      "answer": "The return period is 30 days for unopened products. Express shipping costs 15 euros.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "support_faq.html",
+          "page": 2
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        }
+      ],
+      "latency_ms": 74833.6,
+      "tokens": 1993,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q19",
+      "kind": "dutch",
+      "question": "Hoeveel vakantiedagen krijgt een fulltime medewerker?",
+      "answerable": true,
+      "answer": "Een fulltime medewerker krijgt 25 vakantiedagen per jaar.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 50124.3,
+      "tokens": 1565,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q20",
+      "kind": "dutch",
+      "question": "Wat kost het Basic-abonnement per maand?",
+      "answerable": true,
+      "answer": "Het Basic-abonnement kost 49 euro per maand.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "retrieved": [
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 3
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 36842.4,
+      "tokens": 1539,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q21",
+      "kind": "unanswerable-world",
+      "question": "What is the capital of France?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "retrieved": [
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 4
+        }
+      ],
+      "cited": [],
+      "latency_ms": 21041.8,
+      "tokens": 697,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q22",
+      "kind": "unanswerable-offtopic",
+      "question": "What is the weather forecast for Amsterdam tomorrow?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "retrieved": [
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        }
+      ],
+      "cited": [],
+      "latency_ms": 27116.6,
+      "tokens": 1015,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q23",
+      "kind": "unanswerable-near-miss",
+      "question": "What is the price of the Voltix 3?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "retrieved": [
+        {
+          "filename": "product_guide.docx",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 1
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 3
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 4
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 1
+        }
+      ],
+      "cited": [],
+      "latency_ms": 33885.4,
+      "tokens": 1224,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q24",
+      "kind": "unanswerable-near-miss",
+      "question": "What is the company's policy on parental leave?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "retrieved": [
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 1
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 2
+        },
+        {
+          "filename": "employee_handbook.pdf",
+          "page": 4
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 2
+        },
+        {
+          "filename": "support_faq.html",
+          "page": 3
+        },
+        {
+          "filename": "q3_roadmap.pptx",
+          "page": 3
+        }
+      ],
+      "cited": [],
+      "latency_ms": 37231.5,
+      "tokens": 1290,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "q25",
+      "kind": "unanswerable-world",
+      "question": "How many kWh does a Tesla Powerwall store?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "retrieved": [
+        {
+          "filename": "product_guide.docx",
+          "page": 2
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 1
+        },
+        {
+          "filename": "product_guide.docx",
+          "page": 4
+        }
+      ],
+      "cited": [],
+      "latency_ms": 35619.4,
+      "tokens": 940,
+      "planner_fallback": false,
+      "verifier_failed": false
+    }
+  ]
+}

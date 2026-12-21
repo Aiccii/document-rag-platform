@@ -1,0 +1,25 @@
+{"id": "q01", "kind": "single-fact", "question": "How many vacation days do full-time employees get?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 1}], "expected": [["25"]]}
+{"id": "q02", "kind": "single-fact", "question": "For how many days is sick leave paid in full?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 1}], "expected": [["30"]]}
+{"id": "q03", "kind": "single-fact", "question": "How many days per week can I work remotely?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 2}], "expected": [["3", "three"]]}
+{"id": "q04", "kind": "single-fact", "question": "How much is the home office allowance?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 2}], "expected": [["300"]]}
+{"id": "q05", "kind": "single-fact", "question": "What is the daily meal reimbursement limit when traveling?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 3}], "expected": [["35"]]}
+{"id": "q06", "kind": "single-fact", "question": "From what amount do travel costs need approval before booking?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 3}], "expected": [["500"]]}
+{"id": "q07", "kind": "single-fact", "question": "How often must passwords be changed?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 4}], "expected": [["90"]]}
+{"id": "q08", "kind": "single-fact", "question": "Within how long must a security incident be reported?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 4}], "expected": [["24"]]}
+{"id": "q09", "kind": "docx-section", "question": "Which firmware version does the Voltix 10 require?", "answerable": true, "gold": [{"filename": "product_guide.docx", "page": 2}], "expected": [["4.2"]]}
+{"id": "q10", "kind": "docx-table", "question": "How much does the Pro plan cost per month?", "answerable": true, "gold": [{"filename": "product_guide.docx", "page": 3}], "expected": [["129"]]}
+{"id": "q11", "kind": "docx-section", "question": "How long is the Voltix 10 warranty?", "answerable": true, "gold": [{"filename": "product_guide.docx", "page": 4}], "expected": [["3 year", "three year", "3-year", "3 jaar"]]}
+{"id": "q12", "kind": "docx-section", "question": "What is the usable capacity of the Voltix 10?", "answerable": true, "gold": [{"filename": "product_guide.docx", "page": 1}], "expected": [["10 kwh", "10kwh"]]}
+{"id": "q13", "kind": "pptx-slide", "question": "When is the Voltix 2 launch?", "answerable": true, "gold": [{"filename": "q3_roadmap.pptx", "page": 2}], "expected": [["14 october", "october 14"]]}
+{"id": "q14", "kind": "pptx-slide", "question": "How many engineers will be hired in Q3?", "answerable": true, "gold": [{"filename": "q3_roadmap.pptx", "page": 3}], "expected": [["six", "6"]]}
+{"id": "q15", "kind": "pptx-notes", "question": "What budget was approved?", "answerable": true, "gold": [{"filename": "q3_roadmap.pptx", "page": 3}], "expected": [["2.4"]]}
+{"id": "q16", "kind": "pptx-table", "question": "When does the rollout start in Germany?", "answerable": true, "gold": [{"filename": "q3_roadmap.pptx", "page": 4}], "expected": [["november"]]}
+{"id": "q17", "kind": "html-section", "question": "What are the support hours?", "answerable": true, "gold": [{"filename": "support_faq.html", "page": 3}], "expected": [["08:00", "8:00", "8 am"]]}
+{"id": "q18", "kind": "multi-part", "question": "How long is the return period, and how much does express shipping cost?", "answerable": true, "gold": [{"filename": "support_faq.html", "page": 2}, {"filename": "support_faq.html", "page": 4}], "expected": [["30"], ["15"]]}
+{"id": "q19", "kind": "dutch", "question": "Hoeveel vakantiedagen krijgt een fulltime medewerker?", "answerable": true, "gold": [{"filename": "employee_handbook.pdf", "page": 1}], "expected": [["25"]]}
+{"id": "q20", "kind": "dutch", "question": "Wat kost het Basic-abonnement per maand?", "answerable": true, "gold": [{"filename": "product_guide.docx", "page": 3}], "expected": [["49"]]}
+{"id": "q21", "kind": "unanswerable-world", "question": "What is the capital of France?", "answerable": false, "gold": [], "expected": []}
+{"id": "q22", "kind": "unanswerable-offtopic", "question": "What is the weather forecast for Amsterdam tomorrow?", "answerable": false, "gold": [], "expected": []}
+{"id": "q23", "kind": "unanswerable-near-miss", "question": "What is the price of the Voltix 3?", "answerable": false, "gold": [], "expected": []}
+{"id": "q24", "kind": "unanswerable-near-miss", "question": "What is the company's policy on parental leave?", "answerable": false, "gold": [], "expected": []}
+{"id": "q25", "kind": "unanswerable-world", "question": "How many kWh does a Tesla Powerwall store?", "answerable": false, "gold": [], "expected": []}

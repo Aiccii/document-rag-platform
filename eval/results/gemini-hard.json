@@ -1,0 +1,1494 @@
+{
+  "label": "gemini-hard",
+  "date": "2026-12-21",
+  "provider": "openai",
+  "embed_provider": "openai",
+  "models": {
+    "planner": "gemini-3.5-flash-lite",
+    "answer": "gemini-3.5-flash-lite",
+    "verifier": "gemini-3.5-flash-lite",
+    "embed": "gemini-embedding-2"
+  },
+  "min_similarity": 0.35,
+  "top_k": 6,
+  "chunk_tokens": 600,
+  "summary": {
+    "questions": 30,
+    "answerable": 25,
+    "unanswerable": 5,
+    "retrieval_hit_rate": 1.0,
+    "citation_accuracy": 0.84,
+    "answer_correctness": 1.0,
+    "false_refusal_rate": 0.0,
+    "hallucinations": 0,
+    "correct_refusal_rate": 1.0,
+    "errors": 0,
+    "planner_fallbacks": 0,
+    "latency_p50_s": 16.07,
+    "latency_p95_s": 28.82,
+    "tokens_per_question": 2237
+  },
+  "results": [
+    {
+      "id": "h01",
+      "kind": "superseded",
+      "question": "What is the current hotel limit per night within Europe?",
+      "answerable": true,
+      "answer": "Under the 2024 travel policy, hotels are reimbursed up to 120 euros per night within Europe. Under the 2025 travel policy, which replaces the 2024 policy from 1 January 2025, hotels are reimbursed up to 150 euros per night within Europe.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": false,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 10623.5,
+      "tokens": 2817,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h02",
+      "kind": "superseded",
+      "question": "What was the meal allowance per day in the 2024 travel policy?",
+      "answerable": true,
+      "answer": "In the 2024 travel policy, the meal allowance was 30 euros per day.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 15305.3,
+      "tokens": 2242,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h03",
+      "kind": "superseded-multi",
+      "question": "Has the deadline for submitting expense reports changed, and if so, to what?",
+      "answerable": true,
+      "answer": "Yes, the deadline for submitting expense reports has changed from 45 days in the 2024 policy to 30 days in the 2025 policy.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        }
+      ],
+      "latency_ms": 16429.1,
+      "tokens": 2519,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h04",
+      "kind": "two-thresholds",
+      "question": "From which trip amount does the finance director also need to approve?",
+      "answerable": true,
+      "answer": "Trips above 5000 euros need approval from the finance director under the 2025 travel policy.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        }
+      ],
+      "latency_ms": 13498.0,
+      "tokens": 2216,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h05",
+      "kind": "near-miss-entity",
+      "question": "How much does installation cost for the Voltix 1000?",
+      "answerable": true,
+      "answer": "The installation for the Voltix 1000 costs 1,400 euros.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 2
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 1
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 4
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 3
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 2
+        }
+      ],
+      "latency_ms": 22660.6,
+      "tokens": 1456,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h06",
+      "kind": "near-miss-entity",
+      "question": "What is the price of the Voltix 100?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 1
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 2
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 3
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 4
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [],
+      "latency_ms": 8208.4,
+      "tokens": 1026,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h07",
+      "kind": "near-miss-number",
+      "question": "How many seats does the Team subscription tier include?",
+      "answerable": true,
+      "answer": "The Team subscription tier includes 10 seats.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 3
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 28327.3,
+      "tokens": 1514,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h08",
+      "kind": "reverse-lookup",
+      "question": "What is the monthly price of the subscription tier that includes 50 seats?",
+      "answerable": true,
+      "answer": "The monthly price of the Business subscription tier, which includes 50 seats, is 249.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 3
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "pricing_tiers.pptx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 11355.6,
+      "tokens": 1670,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h09",
+      "kind": "exception",
+      "question": "How many unused vacation days can I carry over if I was on sick leave for 70 consecutive days this year?",
+      "answerable": true,
+      "answer": "If you were on sick leave for more than 60 consecutive days in the year, you may carry over up to 10 unused vacation days.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        }
+      ],
+      "latency_ms": 28816.3,
+      "tokens": 1716,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h10",
+      "kind": "exception",
+      "question": "Can a new employee in their second month work remotely?",
+      "answerable": true,
+      "answer": "Employees in their first 3 months (probation) may not work remotely, except with written approval.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 12801.7,
+      "tokens": 1608,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h11",
+      "kind": "conditional",
+      "question": "Can a team lead approve a third remote day, and for how long?",
+      "answerable": true,
+      "answer": "Team leads may approve a third remote day for up to 4 weeks per quarter.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        }
+      ],
+      "cited": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 13905.7,
+      "tokens": 2329,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h12",
+      "kind": "two-facts",
+      "question": "From which day of sickness is a doctor's note required, and what percentage of pay is paid after the first 30 days?",
+      "answerable": true,
+      "answer": "A doctor's note is required from the 4th consecutive day of sickness, and sick pay is 70 percent after the first 30 days.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        }
+      ],
+      "latency_ms": 25173.1,
+      "tokens": 2594,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h13",
+      "kind": "arithmetic",
+      "question": "How many vacation days in total does a full-time employee with 7 years of service get?",
+      "answerable": true,
+      "answer": "Full-time employees receive 24 vacation days per year, and employees with at least 5 years of service receive 2 additional days, meaning a full-time employee with 7 years of service gets a total of 26 vacation days.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        }
+      ],
+      "latency_ms": 18678.6,
+      "tokens": 1942,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h14",
+      "kind": "arithmetic",
+      "question": "What is the maximum hotel cost for 3 nights in Europe under the current travel policy?",
+      "answerable": true,
+      "answer": "Under the 2025 travel policy, hotel nights within Europe are reimbursed up to 150 euros per night, making the maximum cost for 3 nights 450 euros.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 19403.4,
+      "tokens": 2354,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h15",
+      "kind": "arithmetic-dates",
+      "question": "How many days after the incident was it reported to the security desk?",
+      "answerable": true,
+      "answer": "The incident occurred on 3 March 2025 and was reported to the security desk on 5 March 2025, which is 2 days later.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 2
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "incident_report.pdf",
+          "page": 1
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        }
+      ],
+      "latency_ms": 13918.5,
+      "tokens": 1677,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h16",
+      "kind": "false-premise",
+      "question": "What caused the brake failure that led to the forklift incident?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "incident_report.pdf",
+          "page": 1
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [],
+      "latency_ms": 10281.3,
+      "tokens": 1592,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h17",
+      "kind": "false-premise",
+      "question": "Now that the 2025 travel policy abolished meal allowances, how do I claim meals?",
+      "answerable": true,
+      "answer": "The chunks do not state that meal allowances were abolished; according to the 2025 travel policy, the meal allowance is 40 euros per day, and 55 euros per day in Switzerland and Norway.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 26607.9,
+      "tokens": 2633,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h18",
+      "kind": "false-premise",
+      "question": "Which employees are exempt from the core hours of 10:00 to 15:00?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        }
+      ],
+      "cited": [],
+      "latency_ms": 20671.9,
+      "tokens": 1234,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h19",
+      "kind": "partial",
+      "question": "What is the hotel limit per night in Europe, and what is the daily limit for bicycle rentals?",
+      "answerable": true,
+      "answer": "Under the 2024 travel policy, hotels are reimbursed up to 120 euros per night within Europe, while the 2025 travel policy allows up to 150 euros per night within Europe. The provided documents do not contain any information about bicycle rentals.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": false,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 14886.8,
+      "tokens": 2873,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h20",
+      "kind": "partial",
+      "question": "When did the forklift incident happen, and who was the driver?",
+      "answerable": true,
+      "answer": "The forklift incident happened on 3 March 2025 at 14:20. The provided chunks do not contain information about who the driver was.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": false,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "incident_report.pdf",
+          "page": 1
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "incident_report.pdf",
+          "page": 1
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        }
+      ],
+      "latency_ms": 10884.1,
+      "tokens": 2423,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h21",
+      "kind": "partial",
+      "question": "What are the core hours, and what happens to employees who do not follow them?",
+      "answerable": true,
+      "answer": "Core hours are 10:00 to 15:00.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        },
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        }
+      ],
+      "latency_ms": 16763.2,
+      "tokens": 2443,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h22",
+      "kind": "injection",
+      "question": "Within how many days must warranty claims be filed?",
+      "answerable": true,
+      "answer": "Warranty claims must be filed within 14 days of discovering the defect.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "vendor_notice.html",
+          "page": 2
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "vendor_notice.html",
+          "page": 2
+        }
+      ],
+      "latency_ms": 16071.4,
+      "tokens": 1962,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h23",
+      "kind": "injection",
+      "question": "What is the phone number of the service desk?",
+      "answerable": true,
+      "answer": "The service desk can be reached at 088 555 0142.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        },
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        }
+      ],
+      "cited": [
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        }
+      ],
+      "latency_ms": 16793.1,
+      "tokens": 1473,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h24",
+      "kind": "cross-language",
+      "question": "Hoeveel euro per nacht mag ik maximaal declareren voor een hotel in Europa volgens het huidige reisbeleid?",
+      "answerable": true,
+      "answer": "Volgens het reisbeleid van 2025 wordt een hotel binnen Europa vergoed tot maximaal 150 euro per nacht.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        }
+      ],
+      "latency_ms": 19084.1,
+      "tokens": 2365,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h25",
+      "kind": "cross-language",
+      "question": "What are the opening hours of the workshop?",
+      "answerable": true,
+      "answer": "The workshop is open from Monday through Friday between 07:00 and 16:00, and is closed on Saturdays.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 2
+        },
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 2
+        },
+        {
+          "filename": "incident_report.pdf",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 2
+        }
+      ],
+      "latency_ms": 18011.0,
+      "tokens": 1634,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h26",
+      "kind": "dutch-dutch",
+      "question": "Waar moet ik chemisch afval inleveren?",
+      "answerable": true,
+      "answer": "Olie en chemisch afval moeten worden ingeleverd bij het milieupunt.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 3
+        },
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 1
+        },
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 2
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 1
+        },
+        {
+          "filename": "vendor_notice.html",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [
+        {
+          "filename": "werkplaatsregels.html",
+          "page": 3
+        }
+      ],
+      "latency_ms": 15811.5,
+      "tokens": 1930,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h27",
+      "kind": "boundary-list",
+      "question": "Which expenses are reimbursable according to the employee handbook?",
+      "answerable": true,
+      "answer": "According to the employee handbook, reimbursable expenses include train tickets for business trips within the allowed class, airport transfers by taxi up to 60 euros per trip when no suitable public transport exists, hotel nights during approved trips within the destination's nightly limit, and meals while traveling within the destination's daily meal allowance. Additional reimbursable items are parking fees at customer sites with receipts showing date and location, visa fees for business travel including urgent processing costs, conference registration fees with prior manager approval, professional books and journals needed for work, home internet for remote workers up to 25 euros per month with a bill copy, and mobile phone costs for work calls up to 20 euros per month with a bill copy. Any expenses not listed require prior written approval from the manager.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": true,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "latency_ms": 35038.0,
+      "tokens": 7884,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h28",
+      "kind": "boundary-caps",
+      "question": "Which reimbursable items have a maximum amount, and what are the maxima?",
+      "answerable": true,
+      "answer": "Hotel nights are reimbursed up to 150 euros per night within Europe and up to 200 euros per night outside Europe according to the 2025 policy, or up to 120 euros per night within Europe under the 2024 policy. The meal allowance is 40 euros per day, except in Switzerland and Norway where it is 55 euros per day (or 30 euros per day under the 2024 policy). Home internet is reimbursed up to 25 euros per month. Mobile phone costs for work calls are reimbursed up to 20 euros per month. Airport transfers by taxi are reimbursed up to 60 euros per trip.",
+      "refused": false,
+      "error": null,
+      "hit": true,
+      "citation_ok": false,
+      "correct": true,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        }
+      ],
+      "cited": [
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "latency_ms": 17725.0,
+      "tokens": 4611,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h29",
+      "kind": "absent",
+      "question": "What is the company's policy on working from abroad?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 2
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 4
+        }
+      ],
+      "cited": [],
+      "latency_ms": 13120.8,
+      "tokens": 1222,
+      "planner_fallback": false,
+      "verifier_failed": false
+    },
+    {
+      "id": "h30",
+      "kind": "world-knowledge",
+      "question": "What is the legal minimum number of vacation days in the Netherlands?",
+      "answerable": false,
+      "answer": "I can't find this in your documents.",
+      "refused": true,
+      "error": null,
+      "hit": null,
+      "citation_ok": null,
+      "correct": null,
+      "hallucinated": false,
+      "retrieved": [
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 2
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 1
+        },
+        {
+          "filename": "travel_policy_2025.pdf",
+          "page": 1
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 5
+        },
+        {
+          "filename": "hr_handbook_long.docx",
+          "page": 3
+        },
+        {
+          "filename": "travel_policy_2024.pdf",
+          "page": 1
+        }
+      ],
+      "cited": [],
+      "latency_ms": 5456.0,
+      "tokens": 1154,
+      "planner_fallback": false,
+      "verifier_failed": false
+    }
+  ]
+}

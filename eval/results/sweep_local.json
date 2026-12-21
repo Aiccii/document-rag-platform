@@ -1,0 +1,47 @@
+[
+  {
+    "min_similarity": 0.2,
+    "hit_rate": 1.0,
+    "unanswerable_blocked_by_threshold": 0.0
+  },
+  {
+    "min_similarity": 0.25,
+    "hit_rate": 1.0,
+    "unanswerable_blocked_by_threshold": 0.0
+  },
+  {
+    "min_similarity": 0.3,
+    "hit_rate": 1.0,
+    "unanswerable_blocked_by_threshold": 0.0
+  },
+  {
+    "min_similarity": 0.35,
+    "hit_rate": 1.0,
+    "unanswerable_blocked_by_threshold": 0.0
+  },
+  {
+    "min_similarity": 0.4,
+    "hit_rate": 1.0,
+    "unanswerable_blocked_by_threshold": 0.4
+  },
+  {
+    "min_similarity": 0.45,
+    "hit_rate": 1.0,
+    "unanswerable_blocked_by_threshold": 0.4
+  },
+  {
+    "min_similarity": 0.5,
+    "hit_rate": 1.0,
+    "unanswerable_blocked_by_threshold": 0.6
+  },
+  {
+    "min_similarity": 0.55,
+    "hit_rate": 0.9,
+    "unanswerable_blocked_by_threshold": 0.6
+  },
+  {
+    "min_similarity": 0.6,
+    "hit_rate": 0.9,
+    "unanswerable_blocked_by_threshold": 1.0
+  }
+]
