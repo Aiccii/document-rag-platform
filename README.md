@@ -37,7 +37,7 @@ cp .env.example .env
 docker compose up --build       # starts the app plus an Ollama server and pulls the models in .env
 ```
 
-> The Docker setup has not been run end to end yet. Only `docker compose config` was checked. Use Option A if it fails, and please report what broke.
+> Docker was tested once, on a Mac, with two tiny models (`llama3.2:1b` and `all-minilm`) instead of the default `llama3.1:8b`: the image builds, the models are pulled, `/health` reports both backends reachable, the web page loads, a PDF uploads and is indexed, and an unanswerable question is refused. The 1B model was too small to write a valid answer, so answer quality in Docker has not been checked. Docker on a Mac has no GPU access, so an 8B model is slow there. For a quick start on a Mac, use Option A with LM Studio or Ollama running on the host.
 
 Check that it works:
 
@@ -157,7 +157,7 @@ Headline findings are in [docs/EVALUATION.md](docs/EVALUATION.md#results). Local
 - **Partial answers hide the gap.** When only part of a question is answerable, the answer covers that part and does not say what was left out.
 - **Local models are slow on small machines.** With a 9B model on 16 GB of RAM, one question took 13 s at best and over a minute when memory was tight. An API model is faster.
 - **No authentication, one shared document store.** This is a demo, not a multi-user service.
-- **Docker path not verified end to end.**
+- **Docker:** tested only with tiny models (see Quick start). An 8B model in Docker is untested and slow on a Mac.
 
 ## Where to read next
 
