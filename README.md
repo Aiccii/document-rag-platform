@@ -4,6 +4,10 @@ Upload documents (PDF, DOCX, PPTX, HTML), ask questions, and get answers **only 
 
 Grounding is enforced in code, not left to a prompt: a similarity threshold, a citation check, and a second LLM pass (the Verifier) that drops any claim the cited text doesn't support. One config setting switches between local models (Ollama, LM Studio) and APIs (OpenAI, Azure).
 
+![The same question asked in two windows: Qwen 9B running locally (left) and Gemini Flash Lite through an API (right)](docs/demo.gif)
+
+*The same app and the same document in two windows. Left: Qwen 9B running on a laptop. Right: Gemini Flash Lite through an API. Only a setting differs.*
+
 ## Contents
 
 1. [Quick start](#quick-start)
