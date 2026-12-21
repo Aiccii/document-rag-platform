@@ -47,10 +47,21 @@ curl localhost:8000/health      # shows which LLM and embedding backends are rea
 
 ## How it works
 
+```mermaid
+flowchart LR
+    Q[Question] --> P[Planner<br/>LLM]
+    P --> R[Retriever<br/>no LLM]
+    R -->|nothing similar enough| X[Refusal]
+    R --> A[Answerer<br/>LLM]
+    A --> V[Verifier<br/>code + LLM]
+    V -->|every claim supported| OK[Answer with citations]
+    V -->|no claim survives| X
+    D[(ChromaDB<br/>chunks + embeddings)] --> R
+    U[Upload: PDF, DOCX, PPTX, HTML] --> I[Parse, clean, chunk, embed]
+    I --> D
 ```
-question -> Planner -> Retriever -> Answerer -> Verifier -> answer + citations (or a refusal)
-              LLM       no LLM        LLM      code + LLM
-```
+
+In short: `question -> Planner -> Retriever -> Answerer -> Verifier -> answer + citations (or a refusal)`.
 
 - **Planner** detects the language (Dutch or English) and splits a multi-part question into sub-queries.
 - **Retriever** finds the nearest chunks in ChromaDB and discards anything under `MIN_SIMILARITY`. If nothing is left, it refuses without calling a model.
