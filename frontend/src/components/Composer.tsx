@@ -40,11 +40,11 @@ export function Composer({ busy, onSend, onStop, onAttach, prefill }: Props) {
 
   return (
     <div className="px-4 pb-4 pt-2">
-      <div className="mx-auto flex max-w-3xl items-end gap-2 rounded-3xl border border-line bg-card px-3 py-2 shadow-sm focus-within:border-accent">
+      <div className="mx-auto flex max-w-3xl items-end gap-2 rounded-xl border border-line bg-card px-3 py-2 focus-within:border-muted">
         <button
           type="button"
           onClick={() => files.current?.click()}
-          className="mb-0.5 rounded-full p-2 text-muted hover:bg-hover hover:text-fg"
+          className="mb-0.5 rounded-lg p-2 text-muted hover:bg-hover hover:text-fg"
           aria-label="Upload documents"
           title="Upload documents (PDF, DOCX, PPTX, HTML)"
         >
@@ -81,7 +81,7 @@ export function Composer({ busy, onSend, onStop, onAttach, prefill }: Props) {
           <button
             type="button"
             onClick={onStop}
-            className="mb-0.5 flex size-9 items-center justify-center rounded-full bg-fg text-surface"
+            className="mb-0.5 flex size-9 items-center justify-center rounded-lg bg-fg text-surface"
             aria-label="Stop generating"
             title="Stop"
           >
@@ -92,7 +92,7 @@ export function Composer({ busy, onSend, onStop, onAttach, prefill }: Props) {
             type="button"
             onClick={submit}
             disabled={!text.trim()}
-            className="mb-0.5 flex size-9 items-center justify-center rounded-full bg-fg text-surface disabled:opacity-25"
+            className="mb-0.5 flex size-9 items-center justify-center rounded-lg bg-fg text-surface disabled:opacity-25"
             aria-label="Send message"
             title="Send (Enter)"
           >
@@ -101,7 +101,7 @@ export function Composer({ busy, onSend, onStop, onAttach, prefill }: Props) {
         )}
       </div>
       <p className="mx-auto mt-2 max-w-3xl text-center text-xs text-muted">
-        Answers come only from your documents. Check the cited sources for anything important.
+        Enter to send, Shift+Enter for a new line.
       </p>
     </div>
   );

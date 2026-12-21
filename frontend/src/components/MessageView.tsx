@@ -8,10 +8,10 @@ import { Icon } from "./icons";
 
 // The progress steps shown while waiting, in the order the backend does them.
 const STEPS: { stage: Stage; label: string }[] = [
-  { stage: "planning", label: "Understanding your question" },
+  { stage: "planning", label: "Reading the question" },
   { stage: "retrieving", label: "Searching your documents" },
-  { stage: "answering", label: "Writing an answer from the sources" },
-  { stage: "verifying", label: "Checking every claim against its sources" },
+  { stage: "answering", label: "Writing the answer" },
+  { stage: "verifying", label: "Checking each claim against its source" },
 ];
 
 /** The list of steps with a tick for finished ones and a spinner for the current one. */
@@ -110,7 +110,7 @@ function Answer({ r }: { r: AskResponse }) {
   return (
     <div>
       {r.refused ? (
-        <div className="flex items-start gap-3 rounded-2xl border border-line bg-hover/60 p-4">
+        <div className="flex items-start gap-3 rounded-lg border border-line bg-hover/60 p-4">
           <Icon name="search" className="mt-0.5 shrink-0 text-muted" />
           <div>
             <p className="text-[15px] font-medium">{r.answer}</p>
@@ -152,7 +152,7 @@ function Assistant({ m }: { m: AssistantMessage }) {
   if (m.status === "stopped") return <p className="text-sm text-muted">Stopped.</p>;
   if (m.status === "error") {
     return (
-      <div className="flex items-start gap-3 rounded-2xl bg-err-bg p-4 text-err" role="alert">
+      <div className="flex items-start gap-3 rounded-lg bg-err-bg p-4 text-err" role="alert">
         <Icon name="alert" className="mt-0.5 shrink-0" />
         <div>
           <p className="text-sm font-medium">Something went wrong</p>
@@ -169,16 +169,11 @@ export function MessageView({ m }: { m: Message }) {
   if (m.role === "user") {
     return (
       <div className="flex justify-end">
-        <div className="max-w-[85%] whitespace-pre-wrap break-words rounded-3xl bg-bubble px-4 py-2.5 text-[15px] leading-6">{m.text}</div>
+        <div className="max-w-[85%] whitespace-pre-wrap break-words rounded-xl bg-bubble px-4 py-2.5 text-[15px] leading-6">{m.text}</div>
       </div>
     );
   }
   return (
-    <div className="flex gap-3">
-      <div className="mt-1 flex size-7 shrink-0 items-center justify-center rounded-full border border-line text-muted" aria-hidden="true">
-        <Icon name="chat" size={14} />
-      </div>
-      <div className="min-w-0 flex-1"><Assistant m={m} /></div>
-    </div>
+    <div className="min-w-0"><Assistant m={m} /></div>
   );
 }

@@ -78,7 +78,7 @@ describe("MessageView", () => {
 describe("App", () => {
   it("asks for an upload when there are no documents, and shows the model name", async () => {
     render(<App />);
-    expect(screen.getByText("What would you like to know?")).toBeTruthy();
+    expect(screen.getByText("Ask about your documents")).toBeTruthy();
     expect(screen.getByText(/Upload documents to start/)).toBeTruthy();
     await waitFor(() => expect(screen.getByText("qwen-test")).toBeTruthy());
   });
@@ -97,7 +97,7 @@ describe("App", () => {
     fireEvent.change(box, { target: { value: "How many vacation days?" } });
     fireEvent.keyDown(box, { key: "Enter" });
 
-    await waitFor(() => expect(screen.getByText("Understanding your question")).toBeTruthy());
+    await waitFor(() => expect(screen.getByText("Reading the question")).toBeTruthy());
     expect(screen.getByRole("button", { name: "Stop generating" })).toBeTruthy();
     expect(api.askStream).toHaveBeenCalledWith("How many vacation days?", [], expect.any(Function), expect.any(AbortSignal));
 

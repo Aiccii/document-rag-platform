@@ -169,9 +169,9 @@ export default function App() {
           <button onClick={() => setSidebarOpen(true)} className="rounded-lg p-2 hover:bg-hover md:hidden" aria-label="Open sidebar">
             <Icon name="menu" />
           </button>
-          <span className="text-sm font-medium text-muted">Document Chat</span>
+          <span className="text-sm font-medium text-muted">Document Q&amp;A</span>
           <span
-            className="ml-auto flex items-center gap-2 rounded-full border border-line px-3 py-1 text-xs text-muted"
+            className="ml-auto flex items-center gap-2 rounded-md border border-line px-3 py-1 text-xs text-muted"
             title={healthFailed ? "Cannot reach the server" : allReachable ? "Model and embeddings reachable" : "A backend is not reachable"}
           >
             <span className={`size-2 rounded-full ${healthFailed || allReachable === false ? "bg-err" : allReachable ? "bg-accent" : "bg-muted"}`} />
@@ -192,14 +192,14 @@ export default function App() {
               {active.messages.map((m) => <MessageView key={m.id} m={m} />)}
             </div>
           ) : (
-            <EmptyState documents={documents} onPick={(q) => void send(q)} onUpload={upload} />
+            <EmptyState documents={documents} onUpload={upload} />
           )}
         </div>
 
         <Composer busy={busy} onSend={(t) => void send(t)} onStop={stop} onAttach={upload} />
 
         {dragging && (
-          <div className="pointer-events-none absolute inset-3 z-40 flex items-center justify-center rounded-2xl border-2 border-dashed border-accent bg-surface/80 text-lg font-medium">
+          <div className="pointer-events-none absolute inset-3 z-40 flex items-center justify-center rounded-xl border-2 border-dashed border-accent bg-surface/80 text-lg font-medium">
             Drop files to add them to your documents
           </div>
         )}
